@@ -1,4 +1,4 @@
-# Template: scripts/render-packaging.mjs fills 0.1.1, k9n-dev/nail-cue and the hashes on each release.
+# Template: scripts/render-packaging.mjs fills 0.2.0, k9n-dev/nail-cue and the hashes on each release.
 # The rendered file belongs into the tap repo (k9n-dev/homebrew-tap, Casks/nailcue.rb).
 cask "nailcue" do
   # ---------------------------------------------------------------------------
@@ -13,9 +13,9 @@ cask "nailcue" do
 
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.1"
-  sha256 arm:   "930eb02435c6d110ea43b629381ee9c6558da1e2e8f7959302ecf1cebab5edb8",
-         intel: "7dd4d6f8e4d59aa7ebdfc3cb4b62f1d775412370f8b9eee559f5c03777c329a9"
+  version "0.2.0"
+  sha256 arm:   "811929aa2592b39ff0c662c201e4c27ffca0eaffd51c4881d5500980aaf8e636",
+         intel: "09a499d0421172ba489f95e028f9b6dbc23697c1a5424c1b70818f9db7d8e9e1"
 
   url "https://github.com/#{repo}/releases/download/v#{version}/NailCue-#{version}-mac-#{arch}.dmg"
   name "NailCue"
